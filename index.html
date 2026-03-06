@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Job Opportunity - Demo</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4f6f9;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            width: 500px;
+            margin: auto;
+            box-shadow: 0px 0px 10px gray;
+        }
+
+        input {
+            width: 80%;
+            padding: 10px;
+            margin: 10px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .warning {
+            margin-top: 20px;
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Software Developer Job Opportunity</h2>
+
+        <p>Enter your email to receive the job description.</p>
+
+        <input type="text" placeholder="Enter your email">
+
+        <br>
+
+        <button onclick="showMessage()">Submit</button>
+
+        <p class="warning" id="msg"></p>
+
+    </div>
+
+    <script>
+        function showMessage() {
+            document.getElementById("msg").innerHTML =
+                "This is a cybersecurity awareness demo. Always verify job offers and suspicious links.";
+        }
+    </script>
+
+</body>
+
+</html>
